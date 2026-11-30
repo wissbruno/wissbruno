@@ -61,22 +61,30 @@
 
 <br/>
 
+## 🛡️ Projeto em destaque
+
+**[ContextShield](https://github.com/kaicmarin/contextshield)** · antifraude contra o golpe da falsa central (projeto A3, em grupo)
+> Microsserviços em Java 21 + Spring Boot, PostgreSQL na nuvem, motor de risco explicável e serviço de ML em modo sombra (regressão logística e random forest). 153 testes automatizados e CI no GitHub Actions. Minha parte: apresentação de ML, demos dos checkpoints e o recurso completo de acessibilidade ([PR #8](https://github.com/kaicmarin/contextshield/pull/8)).
+
+<br/>
+
 ## 🛤️ Trajetória
 
 **🟢 Analista de Logística Jr. · Torre de Controle — Suzano S.A.** &nbsp;`ago/2026 → hoje`
-> Projetos de tecnologia que atravessam toda a operação de transporte da logística UNBC. Traduzo rotinas e dados operacionais em soluções automatizadas, com dados confiáveis, processos auditáveis e visibilidade de ponta a ponta, na interface entre operação e tecnologia (SAP S/4HANA, OTM, GCP, Power Platform, Python e agentes de IA). Também sou ponto de contato com transportadoras parceiras para mapear dores e desenhar soluções.
+> Desenvolvedor da Torre de Controle da logística UNBC. Construí, com IA como par de programação, um sistema de alertas preventivos: robô em Python que roda a cada 15 min cruzando TMS, ERP (BigQuery) e rastreamento por GPS, motor de regras por etapa do transporte, escalada automática em 3 níveis (Power Automate, Planner, Teams) e painel web com mapa em tempo real e modo TV. Piloto de 2 para **10+ unidades** em dois meses, com **~490 testes automatizados**. Também construí o BI de aderência à grade de descarga (Power BI + BigQuery, com fonte reserva automática em Python).
 
 **🔵 Estágio em Dados e Automação · Logística de Transportes — Suzano S.A.** &nbsp;`ago/2025 → ago/2026`
-> **30+ soluções** de automação (Power Automate, Power Apps, Python) substituindo planilhas manuais · **90%+ de redução** na execução de processos manuais · ferramentas adotadas por **7 equipes**: Operações, Logística Reversa, Pagamentos, Ocorrências, Customer, Comercial e Last Mile · pipelines de dados para visibilidade em tempo real · protótipo full stack para comunicação com fornecedores.
+> **30+ soluções** (Python, Power Automate, Power Apps, Power BI) para 7 áreas da logística · **90%+ menos execução manual** nos processos atendidos · automação em Python + Playwright **8,4x mais rápida** num sistema legado · portal full stack (React, TypeScript, FastAPI) para transportadoras · premiado no **SuzanOscar** do Programa de Estágio.
 
-**🎓 Sistemas de Informação — Universidade Anhembi Morumbi**
+**🎓 Sistemas de Informação — Universidade Anhembi Morumbi** &nbsp;`conclusão dez/2026`
 
 <br/>
 
 ## 🎯 Atualmente
 
 - 🔭 Aprofundando em **engenharia de dados**, **back-end** e **IA aplicada**
-- 🤖 Construindo **agentes de IA** para a operação logística
+- 🤖 Construindo **agentes de IA** e alertas inteligentes para a operação logística
+- 🎓 Terminando o **CS50P** (Harvard) e a graduação
 - ☁️ Evoluindo pipelines e automações em **GCP**
 
 <br/>
