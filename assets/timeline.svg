@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <defs>
+    <linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="1100" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".6" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .line{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 3s ease-out .3s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .m{opacity:0;animation:pop .5s ease-out forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .now{transform-box:fill-box;transform-origin:center;animation:ring 2s infinite}
+    @keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(3);opacity:0}}
+  </style>
+  <rect width="1199" height="229" x="0.5" y="0.5" rx="16" fill="#080d17" stroke="#1f2937"/>
+  <text class="mono" x="30" y="34" fill="#94a3b8" font-size="13">TRAJETÓRIA</text>
+  <line x1="100" y1="110" x2="1100" y2="110" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <line class="line" x1="100" y1="110" x2="1100" y2="110" stroke="url(#ln)" stroke-width="4" stroke-linecap="round"/>
+
+  <g class="mono" font-size="12" text-anchor="middle">
+    <g class="m" style="animation-delay:.4s"><circle cx="100" cy="110" r="9" fill="#0b0f19" stroke="#22d3ee" stroke-width="3"/><text x="100" y="80" fill="#67e8f9" font-weight="700">ago/2025</text><text x="100" y="142" fill="#e2e8f0">Estágio em Dados</text><text x="100" y="160" fill="#64748b">e Automação</text></g>
+    <g class="m" style="animation-delay:1s"><circle cx="300" cy="110" r="9" fill="#0b0f19" stroke="#22d3ee" stroke-width="3"/><text x="300" y="80" fill="#67e8f9" font-weight="700">2025-26</text><text x="300" y="142" fill="#e2e8f0">30+ soluções</text><text x="300" y="160" fill="#64748b">7 áreas atendidas</text></g>
+    <g class="m" style="animation-delay:1.5s"><circle cx="500" cy="110" r="9" fill="#0b0f19" stroke="#60a5fa" stroke-width="3"/><text x="500" y="80" fill="#93c5fd" font-weight="700">jul/2026</text><text x="500" y="142" fill="#e2e8f0">SuzanOscar</text><text x="500" y="160" fill="#64748b">AI Fluency · Anthropic</text></g>
+    <g class="m" style="animation-delay:2s"><circle cx="700" cy="110" r="9" fill="#0b0f19" stroke="#a78bfa" stroke-width="3"/><text x="700" y="80" fill="#c4b5fd" font-weight="700">ago/2026</text><text x="700" y="142" fill="#e2e8f0">Analista de</text><text x="700" y="160" fill="#64748b">Logística Jr.</text></g>
+    <g class="m" style="animation-delay:2.5s"><circle cx="900" cy="110" r="9" fill="#0b0f19" stroke="#34d399" stroke-width="3"/><circle class="now" cx="900" cy="110" r="9" fill="none" stroke="#34d399" stroke-width="2"/><text x="900" y="80" fill="#6ee7b7" font-weight="700">out/2026 →</text><text x="900" y="142" fill="#e2e8f0">Torre de Controle</text><text x="900" y="160" fill="#64748b">em produção</text></g>
+    <g class="m" style="animation-delay:3s"><circle cx="1100" cy="110" r="9" fill="#0b0f19" stroke="#475569" stroke-width="3" stroke-dasharray="3 3"/><text x="1100" y="80" fill="#94a3b8" font-weight="700">dez/2026</text><text x="1100" y="142" fill="#e2e8f0">Formatura</text><text x="1100" y="160" fill="#64748b">Sistemas de Informação</text></g>
+  </g>
+  <text class="mono" x="1170" y="210" fill="#334155" font-size="11" text-anchor="end">próximo: engenharia de dados + IA aplicada</text>
+</svg>

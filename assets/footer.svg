@@ -1,28 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
   <defs>
-    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/>
-    </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="180" rx="22"/></clipPath>
-    <style>
-      .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
-      .glow { animation: glow 3s ease-in-out infinite; }
-      @keyframes glow { 0%,100% { opacity: .75 } 50% { opacity: 1 } }
-    </style>
+    <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".35"/></linearGradient>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="180" fill="#070b14"/>
-    <!-- ondas: cada path tem 2 períodos (2400px) e desliza 1200px -->
-    <path d="M0 120 Q150 90 300 120 T600 120 T900 120 T1200 120 T1500 120 T1800 120 T2100 120 T2400 120 V180 H0Z" fill="url(#w1)" fill-opacity=".18">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="12s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0 135 Q150 162 300 135 T600 135 T900 135 T1200 135 T1500 135 T1800 135 T2100 135 T2400 135 V180 H0Z" fill="#8b5cf6" fill-opacity=".22">
-      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="16s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0 150 Q150 135 300 150 T600 150 T900 150 T1200 150 T1500 150 T1800 150 T2100 150 T2400 150 V180 H0Z" fill="#22d3ee" fill-opacity=".25">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  <text x="600" y="66" text-anchor="middle" class="sans glow" font-size="28" font-weight="800" fill="url(#w1)">Bora construir algo com impacto?</text>
-  <text x="600" y="96" text-anchor="middle" class="sans" font-size="15" fill="#94a3b8">Dados · Automação · Full Stack · IA — São Paulo, BR</text>
+  <style>
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+  </style>
+  <rect width="1200" height="160" rx="16" fill="#080d17"/>
+  <path fill="url(#w2)" d="M0 110 Q150 80 300 110 T600 110 T900 110 T1200 110 T1500 110 T1800 110 V160 H0 Z">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path fill="url(#w1)" d="M0 125 Q150 100 300 125 T600 125 T900 125 T1200 125 T1500 125 T1800 125 V160 H0 Z">
+    <animateTransform attributeName="transform" type="translate" values="-600 0;0 0" dur="12s" repeatCount="indefinite"/>
+  </path>
+  <text class="sans" x="600" y="56" text-anchor="middle" fill="#e2e8f0" font-size="26" font-weight="800">Bora construir algo que a operação usa de verdade?</text>
+  <text class="mono" x="600" y="84" text-anchor="middle" fill="#64748b" font-size="13">linkedin.com/in/wissbruno · São Paulo, BR</text>
 </svg>

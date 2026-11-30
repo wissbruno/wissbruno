@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+  <style>
+    text{white-space:pre}
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+    .l{opacity:0;animation:in .35s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+    .cmd{clip-path:inset(0 100% 0 0);animation:type 1.4s steps(18) .2s forwards}
+    @keyframes type{to{clip-path:inset(0 0 0 0)}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .art{opacity:0;animation:in .6s ease-out 1.6s forwards}
+    .beacon{animation:beacon 1.6s infinite}
+    @keyframes beacon{0%,100%{fill:#f87171;opacity:1}50%{fill:#7f1d1d;opacity:.5}}
+    .k{fill:#22d3ee}.v{fill:#e2e8f0}.d{fill:#475569}
+  </style>
+  <rect width="1199" height="469" x="0.5" y="0.5" rx="14" fill="#0b0f19" stroke="#1f2937"/>
+  <rect width="1199" height="40" x="0.5" y="0.5" rx="14" fill="#111827"/>
+  <rect width="1199" height="14" x="0.5" y="27" fill="#111827"/>
+  <circle cx="26" cy="20" r="7" fill="#f87171"/><circle cx="50" cy="20" r="7" fill="#fbbf24"/><circle cx="74" cy="20" r="7" fill="#34d399"/>
+  <text class="mono" x="600" y="25" fill="#64748b" font-size="13" text-anchor="middle">bruno@torre: ~</text>
+
+  <g class="mono" font-size="16">
+    <text x="30" y="78"><tspan fill="#34d399">bruno@torre</tspan><tspan fill="#64748b">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#64748b">$ </tspan></text>
+    <text class="cmd" x="182" y="78" fill="#e2e8f0">neofetch --perfil</text>
+  </g>
+
+  <!-- ASCII control tower -->
+  <g class="mono art" font-size="15" fill="#22d3ee" xml:space="preserve">
+    <text x="40" y="120">          .-""""-.</text>
+    <text x="40" y="140">         /  ____  \</text>
+    <text x="40" y="160">        |  |    |  |</text>
+    <text x="40" y="180">     ___|__|____|__|___</text>
+    <text x="40" y="200">    |  [==] [==] [==]  |</text>
+    <text x="40" y="220">    |______________ ___|</text>
+    <text x="40" y="240">          |  ||  |</text>
+    <text x="40" y="260">          |  ||  |</text>
+    <text x="40" y="280">          |  ||  |</text>
+    <text x="40" y="300">       ___|__||__|___</text>
+    <text x="40" y="320">  ____|______________|____</text>
+    <text x="40" y="350" fill="#34d399">   [■■]═══&gt;   [■■]═══&gt;</text>
+    <text x="40" y="372" fill="#475569">  ─────────────────────────</text>
+  </g>
+  <circle class="beacon" cx="148" cy="104" r="6"/>
+
+  <!-- info -->
+  <g class="mono" font-size="16">
+    <text class="l" style="animation-delay:1.7s" x="420" y="120"><tspan fill="#34d399" font-weight="700">bruno</tspan><tspan fill="#64748b">@</tspan><tspan fill="#34d399" font-weight="700">wiss</tspan></text>
+    <text class="l d" style="animation-delay:1.8s" x="420" y="140">──────────────────────────────────────────</text>
+    <text class="l" style="animation-delay:1.95s" x="420" y="168"><tspan class="k">Cargo     </tspan><tspan class="v">Analista de Logística Jr. · Torre de Controle</tspan></text>
+    <text class="l" style="animation-delay:2.1s" x="420" y="194"><tspan class="k">Empresa   </tspan><tspan class="v">Suzano S.A. · Bens de Consumo</tspan></text>
+    <text class="l" style="animation-delay:2.25s" x="420" y="220"><tspan class="k">Foco      </tspan><tspan class="v">Dados · Automação · IA aplicada a Supply Chain</tspan></text>
+    <text class="l" style="animation-delay:2.4s" x="420" y="246"><tspan class="k">Uptime    </tspan><tspan class="v">desde ago/2025 (estágio → analista em 12 meses)</tspan></text>
+    <text class="l" style="animation-delay:2.55s" x="420" y="272"><tspan class="k">Stack     </tspan><tspan class="v">Python · SQL · BigQuery · GCP · Power Platform</tspan></text>
+    <text class="l" style="animation-delay:2.7s" x="420" y="298"><tspan class="k">Par       </tspan><tspan class="v">IA generativa como par de programação</tspan></text>
+    <text class="l" style="animation-delay:2.85s" x="420" y="324"><tspan class="k">Estudando </tspan><tspan class="v">CS50P (Harvard) · Engenharia de Dados</tspan></text>
+    <text class="l" style="animation-delay:3.0s" x="420" y="350"><tspan class="k">Formação  </tspan><tspan class="v">Sistemas de Informação · Anhembi Morumbi · 2026</tspan></text>
+    <text class="l" style="animation-delay:3.15s" x="420" y="376"><tspan class="k">Idiomas   </tspan><tspan class="v">PT-BR nativo · EN intermediário</tspan></text>
+  </g>
+  <g class="l" style="animation-delay:3.35s">
+    <rect x="420" y="394" width="34" height="18" fill="#0b0f19" stroke="#334155"/>
+    <rect x="456" y="394" width="34" height="18" fill="#f87171"/>
+    <rect x="492" y="394" width="34" height="18" fill="#fbbf24"/>
+    <rect x="528" y="394" width="34" height="18" fill="#34d399"/>
+    <rect x="564" y="394" width="34" height="18" fill="#22d3ee"/>
+    <rect x="600" y="394" width="34" height="18" fill="#60a5fa"/>
+    <rect x="636" y="394" width="34" height="18" fill="#a78bfa"/>
+    <rect x="672" y="394" width="34" height="18" fill="#e2e8f0"/>
+  </g>
+  <g class="mono l" font-size="16" style="animation-delay:3.5s">
+    <text x="30" y="446"><tspan fill="#34d399">bruno@torre</tspan><tspan fill="#64748b">:</tspan><tspan fill="#a78bfa">~</tspan><tspan fill="#64748b">$ </tspan><tspan class="cur" fill="#22d3ee">▍</tspan></text>
+  </g>
+</svg>

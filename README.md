@@ -1,109 +1,95 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Bruno Wiss — Dados, Automação, Full Stack e IA"/>
-
-<br/>
+<img src="./assets/hero.svg" width="100%" alt="Bruno Wiss · Dados, Automação e IA aplicada a Supply Chain · Torre de Controle"/>
 
 <a href="https://linkedin.com/in/wissbruno"><img src="https://img.shields.io/badge/LinkedIn-wissbruno-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/wissbruno"><img src="https://img.shields.io/badge/GitHub-wissbruno-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:brunourw@gmail.com"><img src="https://img.shields.io/badge/E--mail-brunourw@gmail.com-0b0f19?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
 <img src="https://komarev.com/ghpvc/?username=wissbruno&style=for-the-badge&color=22d3ee&label=VISITAS"/>
 
 </div>
 
-<br/>
+<img src="./assets/neofetch.svg" width="100%" alt="Terminal neofetch: Bruno Wiss, Analista de Logística Jr. na Torre de Controle da Suzano, foco em dados, automação e IA aplicada"/>
 
-## 👨‍💻 Sobre mim
+## 🛰️ Torre de Controle
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami — Bruno Wiss, estudante de Sistemas de Informação e Analista de Logística Jr. na Torre de Controle da Suzano"/>
+Sou o desenvolvedor da Torre de Controle da logística de Bens de Consumo da Suzano: um sistema que acompanha as cargas da contratação à entrega e avisa a pessoa certa **antes** de um atraso virar perda de agenda ou frete de retorno.
 
-<br/>
+<img src="./assets/torre.svg" width="100%" alt="Simulação ilustrativa da Torre de Controle: mapa com caminhões em rota, alerta crítico, feed de alertas e escalada N1, N2, N3"/>
 
-## ⚡ O que eu construo
+<img src="./assets/pipeline.svg" width="100%" alt="Arquitetura: TMS, ERP via BigQuery e API de GPS alimentam um robô Python a cada 15 minutos, que passa por um motor de regras e gera alertas no Planner e Teams, painel web e BI"/>
 
-<img src="./assets/pipeline.svg" width="100%" alt="Fluxo: Fontes → Pipelines → APIs → Interfaces → IA Generativa"/>
+- 🐍 **Robô em Python** a cada 15 min, com um motor de regras para aceite, placa, grade, GPS, portaria e doca
+- 📣 **Escalada automática em 3 níveis** com Power Automate, Planner, Teams e e-mail
+- 🗺️ **Painel web** gerado pelo robô, com mapa em tempo real, modo TV e linha do tempo de cada carga
+- 📊 **BI de aderência à grade de descarga** em Power BI e BigQuery, com fonte reserva automática em Python
+- ✅ Piloto de **2 para 10+ unidades** em dois meses, com **~490 testes automatizados**
 
-- 🚚 **Automações corporativas** com Python e Power Automate para operações logísticas
-- 🌐 **Portais internos full stack** com React e FastAPI
-- 📊 **Pipelines de dados** para análise e apoio à tomada de decisão
-- 🤖 **Integrações com IA generativa** para otimizar processos internos
+> O código é da empresa e não fica público. Aqui mostro a arquitetura e o raciocínio; os números são de escala, sem dado operacional.
 
-<br/>
+## ⚡ Antes da Torre
 
-## 📈 Números que importam
+<img src="./assets/impacto.svg" width="100%" alt="Estágio: 30+ soluções, 90%+ menos execução manual, 7 áreas atendidas, SuzanOscar, automação 8,4x mais rápida"/>
 
-<img src="./assets/metrics.svg" width="100%" alt="30+ projetos em 11 meses, 90%+ menos processo manual, 7 equipes atendidas, 10+ tecnologias em produção"/>
+## 🛡️ Projeto em destaque
 
-<br/>
+<a href="https://github.com/kaicmarin/contextshield"><img src="./assets/contextshield.svg" width="100%" alt="ContextShield: antifraude contra o golpe da falsa central, Java 21, Spring Boot, microsserviços, 153 testes"/></a>
+
+Projeto A3 de Sistemas Distribuídos, em grupo. Minha parte: a frente de machine learning, as demos dos checkpoints e o recurso completo de acessibilidade ([PR #8](https://github.com/kaicmarin/contextshield/pull/8): painel, atalhos eMAG e VLibras).
+
+## 🛤️ Trajetória
+
+<img src="./assets/timeline.svg" width="100%" alt="Linha do tempo: estágio em ago/2025, SuzanOscar em jul/2026, analista em ago/2026, Torre de Controle em produção desde out/2026, formatura em dez/2026"/>
 
 ## 🧰 Stack
 
 <div align="center">
 
-**Linguagens**<br/>
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,postgres,rust&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,react,fastapi,spring,docker,gcp,git,github,vscode&theme=dark&perline=13" />
 
-**Front-end & Back-end**<br/>
-<img src="https://skillicons.dev/icons?i=react,html,css,fastapi,nodejs&theme=dark" />
+<br/><br/>
 
-**Dados, IA & Low-Code**<br/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white"/>
-<img src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
 <img src="https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle_OTM-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-
-**Cloud & Ferramentas**<br/>
-<img src="https://skillicons.dev/icons?i=gcp,git,github,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/Copilot_Studio-0B0F19?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 
 </div>
 
-<br/>
-
-## 🛡️ Projeto em destaque
-
-**[ContextShield](https://github.com/kaicmarin/contextshield)** · antifraude contra o golpe da falsa central (projeto A3, em grupo)
-> Microsserviços em Java 21 + Spring Boot, PostgreSQL na nuvem, motor de risco explicável e serviço de ML em modo sombra (regressão logística e random forest). 153 testes automatizados e CI no GitHub Actions. Minha parte: apresentação de ML, demos dos checkpoints e o recurso completo de acessibilidade ([PR #8](https://github.com/kaicmarin/contextshield/pull/8)).
-
-<br/>
-
-## 🛤️ Trajetória
-
-**🟢 Analista de Logística Jr. · Torre de Controle — Suzano S.A.** &nbsp;`ago/2026 → hoje`
-> Desenvolvedor da Torre de Controle da logística UNBC. Construí, com IA como par de programação, um sistema de alertas preventivos: robô em Python que roda a cada 15 min cruzando TMS, ERP (BigQuery) e rastreamento por GPS, motor de regras por etapa do transporte, escalada automática em 3 níveis (Power Automate, Planner, Teams) e painel web com mapa em tempo real e modo TV. Piloto de 2 para **10+ unidades** em dois meses, com **~490 testes automatizados**. Também construí o BI de aderência à grade de descarga (Power BI + BigQuery, com fonte reserva automática em Python).
-
-**🔵 Estágio em Dados e Automação · Logística de Transportes — Suzano S.A.** &nbsp;`ago/2025 → ago/2026`
-> **30+ soluções** (Python, Power Automate, Power Apps, Power BI) para 7 áreas da logística · **90%+ menos execução manual** nos processos atendidos · automação em Python + Playwright **8,4x mais rápida** num sistema legado · portal full stack (React, TypeScript, FastAPI) para transportadoras · premiado no **SuzanOscar** do Programa de Estágio.
-
-**🎓 Sistemas de Informação — Universidade Anhembi Morumbi** &nbsp;`conclusão dez/2026`
-
-<br/>
-
-## 🎯 Atualmente
-
-- 🔭 Aprofundando em **engenharia de dados**, **back-end** e **IA aplicada**
-- 🤖 Construindo **agentes de IA** e alertas inteligentes para a operação logística
-- 🎓 Terminando o **CS50P** (Harvard) e a graduação
-- ☁️ Evoluindo pipelines e automações em **GCP**
-
-<br/>
-
-## 📊 Atividade no GitHub
+## 🐍 Atividade
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=wissbruno&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&rank_icon=github&locale=pt-br"/>
-<img height="170" src="https://streak-stats.demolab.com?user=wissbruno&hide_border=true&background=0b0f19&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&sideLabels=cbd5e1&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b&stroke=1e293b&locale=pt_BR"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wissbruno/wissbruno/output/snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wissbruno/wissbruno/output/snake.svg"/>
   <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/wissbruno/wissbruno/output/snake-dark.svg"/>
 </picture>
-
 </div>
+
+<details>
+<summary><b>🇺🇸 English version</b></summary>
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Bora construir algo com impacto?"/>
+**Bruno Wiss** · Data & Automation Analyst at Suzano (Logistics Control Tower) · São Paulo, Brazil
+
+I build the Control Tower for Suzano's Consumer Goods logistics: a system that tracks shipments from carrier hiring to delivery and warns the right person **before** a delay turns into a missed appointment or a return freight.
+
+- 🐍 **Python bot** running every 15 minutes, with a rules engine for offer acceptance, plate, loading slot, GPS, gate and dock
+- 📣 **Automatic 3-level escalation** with Power Automate, Planner, Teams and email
+- 🗺️ **Web dashboard** generated by the bot, with a real-time map, TV mode and a per-shipment timeline
+- 📊 **Unloading schedule adherence BI** with Power BI and BigQuery, plus an automatic Python fallback source
+- ✅ Pilot scaled from **2 to 10+ sites** in two months, backed by **~490 automated tests**
+
+**Before that**, as a Data & Automation intern (Aug 2025 to Aug 2026): 30+ solutions for 7 logistics teams, 90%+ less manual work in the processes covered, a legacy-system automation that runs 8.4x faster, and the internship program's SuzanOscar award.
+
+**Featured project:** [ContextShield](https://github.com/kaicmarin/contextshield), an anti-fraud system against phone scams (Java 21, Spring Boot, microservices, PostgreSQL, ML in shadow mode, 153 automated tests). My part: the machine learning track, checkpoint demos and the full accessibility feature.
+
+**Education:** Information Systems, Anhembi Morumbi University (Dec 2026). Currently studying CS50P (Harvard) and data engineering.
+
+</details>
+
+<img src="./assets/footer.svg" width="100%" alt="Bora construir algo que a operação usa de verdade?"/>

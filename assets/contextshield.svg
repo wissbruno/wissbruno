@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <clipPath id="shc"><path d="M150 50 L230 80 V150 C230 205 195 240 150 255 C105 240 70 205 70 150 V80 Z"/></clipPath>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .scan{animation:scan 3s ease-in-out infinite}
+    @keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(200px)}}
+    .tx{opacity:0;animation:tx 10s infinite}
+    @keyframes tx{0%{opacity:0;transform:translateX(-30px)}4%{opacity:1;transform:translateX(0)}18%{opacity:1}22%{opacity:0}100%{opacity:0}}
+    .dec{opacity:.18;animation:dec 10s infinite}
+    @keyframes dec{0%,3%{opacity:.18}5%,18%{opacity:1}22%,100%{opacity:.18}}
+    .d2{animation-delay:2s}.d3{animation-delay:4s}.d4{animation-delay:6s}.d5{animation-delay:8s}
+  </style>
+  <rect width="1199" height="299" x="0.5" y="0.5" rx="16" fill="#080d17" stroke="#1f2937"/>
+
+  <!-- shield -->
+  <path d="M150 50 L230 80 V150 C230 205 195 240 150 255 C105 240 70 205 70 150 V80 Z" fill="#0b1b2e" stroke="url(#sh)" stroke-width="3" filter="url(#glow)"/>
+  <g clip-path="url(#shc)"><rect class="scan" x="60" y="44" width="180" height="10" fill="#22d3ee" opacity=".35"/></g>
+  <path d="M120 150 l20 20 l40 -44" fill="none" stroke="#34d399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text class="sans" x="280" y="78" fill="#e2e8f0" font-size="30" font-weight="800">ContextShield</text>
+  <text class="mono" x="280" y="104" fill="#94a3b8" font-size="14">antifraude contra o golpe da falsa central · projeto A3 em grupo</text>
+
+  <!-- transactions -->
+  <g class="mono" font-size="12">
+    <g class="tx"><rect x="280" y="128" width="300" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="292" y="148" fill="#cbd5e1">compra R$ 189 · cliente recorrente</text></g>
+    <g class="tx" style="animation-delay:2s"><rect x="280" y="128" width="300" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="292" y="148" fill="#cbd5e1">valor fora do perfil · loja nova</text></g>
+    <g class="tx" style="animation-delay:4s"><rect x="280" y="128" width="300" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="292" y="148" fill="#cbd5e1">pressa incomum · vendedor novo</text></g>
+    <g class="tx" style="animation-delay:6s"><rect x="280" y="128" width="300" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="292" y="148" fill="#cbd5e1">em ligação durante a compra</text></g>
+    <g class="tx" style="animation-delay:8s"><rect x="280" y="128" width="300" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="292" y="148" fill="#cbd5e1">destinatário relatado em golpes</text></g>
+    <text x="596" y="148" fill="#475569">→</text>
+  </g>
+  <!-- decisions -->
+  <g class="mono" font-size="12" text-anchor="middle">
+    <g class="dec"><rect x="620" y="128" width="96" height="30" rx="15" fill="#052e1f" stroke="#34d399"/><text x="668" y="148" fill="#6ee7b7">APROVAR</text></g>
+    <g class="dec d2"><rect x="724" y="128" width="96" height="30" rx="15" fill="#0c2a3a" stroke="#22d3ee"/><text x="772" y="148" fill="#67e8f9">AVISAR</text></g>
+    <g class="dec d3"><rect x="828" y="128" width="104" height="30" rx="15" fill="#422006" stroke="#fbbf24"/><text x="880" y="148" fill="#fde68a">PERGUNTAR</text></g>
+    <g class="dec d4"><rect x="940" y="128" width="96" height="30" rx="15" fill="#2a1a06" stroke="#fb923c"/><text x="988" y="148" fill="#fed7aa">PAUSAR</text></g>
+    <g class="dec d5"><rect x="1044" y="128" width="110" height="30" rx="15" fill="#2a0f14" stroke="#f87171"/><text x="1099" y="148" fill="#fecaca">BLOQUEAR</text></g>
+  </g>
+
+  <g class="mono" font-size="13">
+    <text x="280" y="196" fill="#e2e8f0">Java 21 · Spring Boot · microsserviços · PostgreSQL na nuvem · Docker · GitHub Actions</text>
+    <text x="280" y="222" fill="#94a3b8">motor de risco explicável · 12+ regras · 32 sinais · ML em modo sombra (regressão logística + random forest)</text>
+    <text x="280" y="256" fill="#22d3ee" font-size="20" font-weight="700">153</text><text x="328" y="256" fill="#64748b">testes automatizados</text>
+    <text x="520" y="256" fill="#34d399" font-size="20" font-weight="700">F1 0,84</text><text x="610" y="256" fill="#64748b">dados sintéticos</text>
+    <text x="790" y="256" fill="#a78bfa" font-size="20" font-weight="700">CI</text><text x="822" y="256" fill="#64748b">passando na main</text>
+  </g>
+</svg>
