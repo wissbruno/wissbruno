@@ -47,7 +47,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd dist
+          mkdir -p "$RUNNER_TEMP/publicar"
+          cp dist/*.svg "$RUNNER_TEMP/publicar/"
+          cd "$RUNNER_TEMP/publicar"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
